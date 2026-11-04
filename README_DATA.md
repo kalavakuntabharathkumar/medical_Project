@@ -1,0 +1,1 @@
+Dataset notes: LUNA16 contains CT scans and lung-nodule annotations. Those annotations are not whole-lung masks. For whole-lung segmentation, use an appropriate lung mask dataset or create/obtain valid masks and ensure licensing/access terms are respected.
